@@ -32,9 +32,9 @@ No Makefile. Key operations:
 ## Rules
 
 - Skill behavior is defined by [skills/typo3-a11y/SKILL.md](skills/typo3-a11y/SKILL.md) — its `description` field must begin with `Use when` to activate correctly in Claude Code.
-- Licensing follows the Netresearch split model: code under [LICENSE-MIT](LICENSE-MIT), documentation and skill content under [LICENSE-CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0). SPDX expression: `(MIT AND CC-BY-SA-4.0)`.
+- Licensing follows the Lufox split model: code under [LICENSE-MIT](LICENSE-MIT), documentation and skill content under [LICENSE-CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0). SPDX expression: `(MIT AND CC-BY-SA-4.0)`.
 - Do not add a `version` field to [composer.json](composer.json) — versions are derived from git tags by the Release workflow.
-- All CI workflows in [.github/workflows/](.github/workflows/) must remain thin callers of the shared reusable workflows in `netresearch/skill-repo-skill`, `netresearch/.github` and `netresearch/typo3-ci-workflows` — never inline actions in this repo.
+- All CI workflows in [.github/workflows/](.github/workflows/) must remain thin callers of the shared reusable workflows in `lufox-digital/skill-repo-skill`, `lufox-digital/.github` and `lufox-digital/typo3-ci-workflows` — never inline actions in this repo.
 - Release discipline: tag only **after** the bump PR is merged to `main`; tag-before-bump runs the release against the wrong version and produces a locked broken release.
 - Conformance with the `skill-repo-skill` structural standard is enforced by the `validate.yml` caller on every PR.
 
