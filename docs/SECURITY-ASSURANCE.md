@@ -3,7 +3,7 @@
 
 # Security assurance case — typo3-a11y-skill
 
-This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file or setting that implements it. Reporting a vulnerability: see the [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md). Components: [ARCHITECTURE.md](ARCHITECTURE.md).
+This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file or setting that implements it. Reporting a vulnerability: see the [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md). Components: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## What the repository ships
 
@@ -61,6 +61,6 @@ The repository ships no executable code that takes input: the TypeScript and Flu
 - The required checks are automated. Branch protection requires no approving review, `pr-quality.yml` approves pull requests of collaborators with write access, and repository administrators are exempt from branch protection (repository settings, read 2026-09-30).
 - The skill gives guidance; it does not enforce it. The agent decides what to write, and the result needs the same review as any other code change.
 - The snippets are examples to adapt. They do not validate URLs or other values taken from data attributes or TYPO3 records; the consumer's templates decide what reaches them.
-- Dependency Review, Composer Audit and Opengrep SAST run on pull requests (`security.yml`); the organisation's rule for static analysis is [Static analysis (SAST)](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast). The only declared Composer dependency is `netresearch/composer-agent-skill-plugin` with the constraint `*`, and no lock file is committed.
+- Dependency Review, Composer Audit and Opengrep SAST run on pull requests (`security.yml`); the organisation's rule for static analysis is [Static analysis (SAST)](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast). The only declared Composer dependency is `netresearch/composer-agent-skill-plugin` with the constraint `*`, and no lock file is committed.
 - The reusable workflows are referenced at `@main` of `netresearch/skill-repo-skill`, `netresearch/.github` and `netresearch/typo3-ci-workflows`, so a change there applies here without a change in this repository.
 - Security fixes follow the supported-versions rules of the organisation's security policy; older releases may not receive them.

@@ -85,7 +85,7 @@ The workflows in `.github/workflows/` are thin callers of shared reusables:
   Dependency Review (pull requests only), Composer Audit and Opengrep SAST
   through `netresearch/typo3-ci-workflows`, and CodeQL (the `codeql` job) on
   the GitHub Actions workflows. The organisation's rule for static analysis is
-  [Static analysis (SAST)](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast).
+  [Static analysis (SAST)](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast).
 - `check-template-drift.yml` (`netresearch/.github`): job `Template drift`
   fails when a file governed by the `skill` template differs from it;
   `.github/template.yaml` records the template and its exceptions.

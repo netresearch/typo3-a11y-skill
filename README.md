@@ -55,7 +55,7 @@ Run them locally from the repository root:
 ```bash
 pre-commit run --all-files
 
-base=https://raw.githubusercontent.com/netresearch/skill-repo-skill/main/skills/skill-repo/scripts
+base=https://raw.githubusercontent.com/lufox-digital/skill-repo-skill/main/skills/skill-repo/scripts
 tools=$(mktemp -d)
 curl -fsSL -o "$tools/validate-skill.sh" "$base/validate-skill.sh"
 curl -fsSL -o "$tools/validate-evals.sh" "$base/validate-evals.sh"
@@ -79,11 +79,11 @@ In CI, `validate.yml` (Skill Validation) and `eval-validate.yml` (Eval Validatio
 
 This repository follows the Lufox organisation policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): who holds administrative access to this repository and the organisation.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): who holds administrative access to this repository and the organisation.
 
 The security assurance case for this skill (threat model, trust boundaries, countermeasures and limits) is in [docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md).
 
@@ -93,7 +93,7 @@ Checks that run on pull requests in this repository:
 - Pull requests to `main` or `master`: Harness Verification (`harness-verify.yml`), Security (`security.yml`: Betterleaks secret scanning of the git history, zizmor on the workflow files, Dependency Review, Composer Audit and Opengrep SAST through `netresearch/typo3-ci-workflows`, and CodeQL analysis of the GitHub Actions workflows) and Template drift (`check-template-drift.yml`, which fails when a file governed by the `skill` template of `netresearch/.github` differs from it).
 - Pull requests to `main`: the DCO sign-off check. Configured outside the workflows: Copilot code review (a repository ruleset) and CodeRabbit review. Secret scanning with push protection is enabled for the repository.
 - Not on pull requests: OpenSSF Scorecard (`scorecard.yml`) runs on pushes to `main` or `master`, weekly and on manual dispatch.
-- The organisation's rule for static analysis is [Static analysis (SAST)](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast).
+- The organisation's rule for static analysis is [Static analysis (SAST)](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast).
 
 ## License
 
